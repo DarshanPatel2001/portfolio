@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --velvet-black: #000000;
+  --showroom-white: #ffffff;
+  --silver-mist: #999999;
+  --font-display: 'Unbounded', ui-sans-serif, system-ui;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --font-body: 'Inter', ui-sans-serif, system-ui;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+.display-monumental {
+  font-family: var(--font-display);
+  font-size: clamp(72px, 12vw, 200px);
+  font-weight: 400;
+  line-height: 1.0;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+.display-hero {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 8vw, 120px);
+  font-weight: 400;
+  line-height: 1.0;
+  text-transform: uppercase;
+}
+.display-feature {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 400;
+  line-height: 1.0;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+.display-section {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.11;
+  text-transform: uppercase;
+}
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+.mono-small {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+.mono-plain {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+}
+.btn-primary {
+  display: inline-block;
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 9999px;
+  padding: 14px 28px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  cursor: pointer;
+  transition: background 250ms ease, color 250ms ease;
+  text-decoration: none;
+}
+.btn-primary:hover { background: #ffffff; color: #000000; }
+
+.btn-secondary {
+  display: inline-block;
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #999999;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  cursor: pointer;
+  transition: border-color 250ms ease;
+  text-decoration: none;
+}
+.btn-secondary:hover { border-color: #ffffff; }
+.divider { border: none; border-top: 1px solid #999999; }
